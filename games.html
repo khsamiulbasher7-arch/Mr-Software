@@ -4,83 +4,87 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RetroSoft | Powered by Mr.Software Corporation</title>
-  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="icon" type="image/png" href="retro_logo.png" />
+  <meta property="og:image" content="https://github.io" />
   <style>
-    :root { --bg: #050811; --surface: #0e1628; --border: rgba(245, 158, 11, 0.28); --gold: #f59e0b; --primary: #38bdf8; --accent: #10b981; --text: #f8fafc; --muted: #94a3b8; }
+    :root { --bg: #030610; --surface: #091124; --card: rgba(12, 22, 46, 0.85); --border: rgba(0, 212, 255, 0.35); --neon: #00d4ff; --gold: #fbbf24; --accent: #10b981; --text: #f8fafc; --muted: #94a3b8; }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: radial-gradient(circle at top right, #1a162b, var(--bg) 65%); color: var(--text); line-height: 1.6; min-height: 100vh; }
-    header { display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; background: rgba(5, 8, 17, 0.92); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
-    .brand { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; font-weight: 900; color: var(--gold); letter-spacing: 1px; }
-    .brand img { height: 36px; border-radius: 6px; background: #fff; padding: 2px; }
-    .brand span { color: var(--primary); }
+    body { background: radial-gradient(circle at top center, #0b224a, var(--bg) 65%); color: var(--text); line-height: 1.6; min-height: 100vh; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 14px 8%; background: rgba(3, 6, 16, 0.92); border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 20; }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 1.45rem; font-weight: 900; color: #ffffff; letter-spacing: 1px; }
+    .brand img { height: 46px; width: 46px; border-radius: 50%; border: 2px solid var(--neon); box-shadow: 0 0 12px rgba(0, 212, 255, 0.5); object-fit: cover; }
+    .brand span { color: var(--neon); }
     nav a { color: var(--muted); text-decoration: none; margin-left: 22px; font-weight: 600; transition: 0.2s; }
-    nav a:hover { color: var(--gold); }
-    .hero { padding: 80px 8% 55px; max-width: 1150px; margin: auto; text-align: center; }
-    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; background: rgba(245, 158, 11, 0.12); border: 1px solid var(--gold); color: var(--gold); font-size: 0.85rem; font-weight: 700; margin-bottom: 16px; }
-    .hero h1 { font-size: 3rem; margin-bottom: 14px; }
-    .hero p { color: var(--muted); max-width: 700px; margin: 0 auto 28px; font-size: 1.1rem; }
-    .search-bar { max-width: 520px; margin: auto; display: flex; background: var(--surface); border: 1px solid var(--gold); border-radius: 10px; overflow: hidden; }
-    .search-bar input { flex: 1; padding: 12px 16px; border: none; background: transparent; color: #fff; outline: none; font-size: 0.95rem; }
+    nav a:hover { color: var(--neon); }
+    .hero { padding: 65px 8% 50px; max-width: 1150px; margin: auto; text-align: center; }
+    .hero-logo { width: 155px; height: 155px; border-radius: 50%; border: 3px solid var(--neon); box-shadow: 0 0 30px rgba(0, 212, 255, 0.45); margin-bottom: 20px; object-fit: cover; }
+    .badge { display: inline-block; padding: 6px 18px; border-radius: 20px; background: rgba(0, 212, 255, 0.12); border: 1px solid var(--neon); color: var(--neon); font-size: 0.82rem; font-weight: 700; letter-spacing: 1px; margin-bottom: 14px; }
+    .hero h1 { font-size: 2.9rem; margin-bottom: 12px; text-shadow: 0 0 18px rgba(0, 212, 255, 0.35); }
+    .hero h1 span { color: var(--neon); }
+    .hero p { color: var(--muted); max-width: 680px; margin: 0 auto 28px; font-size: 1.08rem; }
+    .search-bar { max-width: 540px; margin: auto; display: flex; background: var(--surface); border: 1.5px solid var(--neon); border-radius: 10px; box-shadow: 0 0 15px rgba(0, 212, 255, 0.2); overflow: hidden; }
+    .search-bar input { flex: 1; padding: 13px 18px; border: none; background: transparent; color: #fff; outline: none; font-size: 0.98rem; }
     section { padding: 45px 8%; max-width: 1150px; margin: auto; }
-    h2 { font-size: 1.75rem; margin-bottom: 24px; border-left: 4px solid var(--gold); padding-left: 14px; }
+    h2 { font-size: 1.75rem; margin-bottom: 24px; border-left: 4px solid var(--neon); padding-left: 14px; color: #fff; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.3s; }
-    .card:hover { border-color: var(--gold); transform: translateY(-4px); }
-    .tag { font-size: 0.75rem; font-weight: 700; color: var(--accent); margin-bottom: 8px; display: block; }
-    .card h3 { font-size: 1.3rem; color: var(--gold); margin-bottom: 8px; }
-    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
-    .specs { font-size: 0.82rem; color: #cbd5e1; background: rgba(255,255,255,0.04); padding: 10px; border-radius: 8px; margin-bottom: 16px; }
-    .btn { width: 100%; padding: 11px; border: none; border-radius: 8px; background: var(--gold); color: #1a1000; font-weight: 700; cursor: pointer; font-size: 0.92rem; }
-    .btn:hover { background: #fbbf24; }
-    .btn-blue { background: var(--primary); color: #030712; }
-    footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 50px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.3s; }
+    .card:hover { border-color: var(--neon); box-shadow: 0 8px 25px rgba(0, 212, 255, 0.18); transform: translateY(-4px); }
+    .tag { font-size: 0.75rem; font-weight: 700; color: var(--gold); margin-bottom: 8px; display: block; letter-spacing: 0.5px; }
+    .card h3 { font-size: 1.32rem; color: var(--neon); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
+    .specs { font-size: 0.82rem; color: #cbd5e1; background: rgba(0, 212, 255, 0.06); border: 1px solid rgba(0, 212, 255, 0.15); padding: 10px; border-radius: 8px; margin-bottom: 16px; }
+    .btn { width: 100%; padding: 11px; border: none; border-radius: 8px; background: var(--neon); color: #030610; font-weight: 800; cursor: pointer; font-size: 0.92rem; transition: 0.2s; }
+    .btn:hover { background: #67e8f9; }
+    .btn-gold { background: var(--gold); color: #1a1000; }
+    .btn-gold:hover { background: #fde047; }
+    footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 50px; background: rgba(3, 6, 16, 0.85); }
   </style>
 </head>
 <body>
-
   <header>
     <div class="brand">
-      <img src="logo.png" alt="Logo" />
+      <img src="retro_logo.png" alt="RetroSoft Logo" />
       <div>Retro<span>Soft</span></div>
     </div>
     <nav>
-      <a href="index.html">Mr.Software Home</a>
-      <a href="#catalog">Game Catalog</a>
+      <a href="index.html">Mr.Software</a>
+      <a href="#catalog">Game Vault</a>
       <a href="#originals">Original Studio</a>
       <a href="support.html">Support</a>
     </nav>
   </header>
 
   <div class="hero">
-    <div class="badge">POWERED BY MR.SOFTWARE CORPORATION</div>
-    <h1>Preserving Classic Gaming & Building New Worlds.</h1>
-    <p>Welcome to <strong>RetroSoft</strong> — your hub for classic game documentation, system archives, and original indie games built by Kh. Samiul Basher & Rakibul Hasan Jayead.</p>
+    <img src="retro_logo.png" alt="RetroSoft Emblem" class="hero-logo" />
+    <div class="badge">PLAY • EXPLORE • REMEMBER</div>
+    <h1>Welcome to <span>RetroSoft</span></h1>
+    <p>Game Information, Classic Archives &amp; Original PC Games — engineered by Kh. Samiul Basher &amp; Rakibul Hasan Jayead.</p>
     <div class="search-bar">
-      <input type="text" id="gameSearch" placeholder="Search games, genres, or developers..." onkeyup="filterGames()" />
+      <input type="text" id="gameSearch" placeholder="Search classic games, specs, or original releases..." onkeyup="filterGames()" />
     </div>
   </div>
 
   <section id="catalog">
-    <h2>Classic & Legacy Game Archive</h2>
+    <h2>Classic &amp; Legacy Game Information</h2>
     <div class="grid" id="gameGrid">
       <div class="card">
         <div>
           <span class="tag">ACTION / DRIVING // 2011 ARCHIVE</span>
           <h3>Driver: San Francisco</h3>
-          <p>Developed by Ubisoft Reflections. Famous for its innovative Shift mechanic and open-world San Francisco street racing.</p>
+          <p>Developed by Ubisoft Reflections. Known for its unique Shift mechanic and open-world San Francisco street driving experience.</p>
           <div class="specs"><strong>Platform:</strong> Windows PC • <strong>Genre:</strong> Open-World Action Driving</div>
         </div>
-        <button class="btn" onclick="alert('Archive Entry: Driver San Francisco (Ubisoft Reflections).')">View Archive Info</button>
+        <button class="btn" onclick="alert('Driver: San Francisco — Developed by Ubisoft Reflections (2011). Archived info entry on RetroSoft.')">View Game Details</button>
       </div>
 
       <div class="card">
         <div>
-          <span class="tag">CLASSIC ARCHIVE // READY FOR ENTRIES</span>
-          <h3>RetroSoft Vault Slot #02</h3>
-          <p>Space reserved for upcoming classic game history entries, community reviews, and patch documentation.</p>
+          <span class="tag">CLASSIC VAULT // SLOT #02</span>
+          <h3>Upcoming Archive Entry</h3>
+          <p>Reserved for classic PC game documentation, system requirements, and historical retrospectives.</p>
           <div class="specs"><strong>Curator:</strong> RetroSoft Archive Team</div>
         </div>
-        <button class="btn" onclick="alert('More classic game profiles coming soon!')">Coming Soon</button>
+        <button class="btn" onclick="alert('More classic game information coming soon!')">Coming Soon</button>
       </div>
     </div>
   </section>
@@ -91,17 +95,17 @@
       <div class="card">
         <div>
           <span class="tag">IN DEVELOPMENT // BY MR.SOFTWARE TEAM</span>
-          <h3>Project Alpha (Original Game)</h3>
-          <p>Our upcoming original PC game crafted from scratch by Lead Developer Kh. Samiul Basher and Assistant Developer Rakibul Hasan Jayead.</p>
-          <div class="specs"><strong>Engine:</strong> Custom / Indie Pipeline • <strong>Status:</strong> Pre-Production</div>
+          <h3>Project Alpha (Original PC Game)</h3>
+          <p>Our upcoming original indie game built from scratch by Lead Developer Kh. Samiul Basher and Assistant Developer Rakibul Hasan Jayead.</p>
+          <div class="specs"><strong>Studio:</strong> RetroSoft • <strong>Status:</strong> Pre-Production</div>
         </div>
-        <button class="btn btn-blue" onclick="alert('Stay tuned! Original game release by Mr.Software Corporation is in development.')">Development Updates</button>
+        <button class="btn btn-gold" onclick="alert('Project Alpha is currently in development by Mr.Software Corporation!')">Development Roadmap</button>
       </div>
     </div>
   </section>
 
   <footer>
-    <strong>RetroSoft</strong> — Powered by <strong>Mr.Software Corporation</strong>. All rights reserved. • © 2026 Kh. Samiul Basher & Rakibul Hasan Jayead.
+    <strong>RetroSoft</strong> — Powered by <strong>Mr.Software Corporation</strong>. All rights reserved. • © 2026 Kh. Samiul Basher &amp; Rakibul Hasan Jayead.
   </footer>
 
   <script>
