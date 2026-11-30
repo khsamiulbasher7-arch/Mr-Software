@@ -7,8 +7,8 @@
   <style>
     :root {
       --bg: #030712;
-      --card: rgba(17, 24, 39, 0.85);
-      --border: rgba(56, 189, 248, 0.25);
+      --card: rgba(17, 24, 39, 0.88);
+      --border: rgba(56, 189, 248, 0.28);
       --primary: #38bdf8;
       --gold: #f59e0b;
       --accent: #10b981;
@@ -25,7 +25,7 @@
     header {
       display: flex; justify-content: space-between; align-items: center;
       padding: 20px 8%; border-bottom: 1px solid var(--border);
-      background: rgba(3, 7, 18, 0.9); position: sticky; top: 0; z-index: 10;
+      background: rgba(3, 7, 18, 0.92); position: sticky; top: 0; z-index: 10;
     }
     .brand { font-size: 1.45rem; font-weight: 900; color: var(--primary); letter-spacing: 1px; }
     .brand span { color: var(--gold); }
@@ -38,8 +38,8 @@
       background: rgba(245, 158, 11, 0.12); border: 1px solid var(--gold);
       color: var(--gold); font-size: 0.85rem; font-weight: 700; margin-bottom: 18px;
     }
-    .hero h1 { font-size: 3.1rem; line-height: 1.15; margin-bottom: 16px; }
-    .hero p { color: var(--muted); font-size: 1.15rem; max-width: 720px; margin: 0 auto 30px; }
+    .hero h1 { font-size: 3rem; line-height: 1.15; margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 1.12rem; max-width: 720px; margin: 0 auto 30px; }
 
     section { padding: 50px 8%; max-width: 1150px; margin: auto; }
     h2 { font-size: 1.8rem; margin-bottom: 26px; border-left: 4px solid var(--gold); padding-left: 14px; }
@@ -55,8 +55,9 @@
     .card h3 { font-size: 1.35rem; color: var(--text); margin-bottom: 10px; }
     .card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 20px; }
     .btn {
-      display: inline-block; text-align: center; padding: 11px 18px; border-radius: 8px;
-      background: var(--primary); color: #030712; font-weight: 700; text-decoration: none;
+      width: 100%; padding: 12px 18px; border: none; border-radius: 8px;
+      background: var(--primary); color: #030712; font-size: 0.95rem;
+      font-weight: 700; cursor: pointer; transition: 0.2s;
     }
     .btn:hover { background: #7dd3fc; }
     .btn-gold { background: var(--gold); color: #1a1000; }
@@ -98,7 +99,7 @@
             Explore AETHEN AI & EVILTRON AI — offline-first Windows desktop assistants powered by local LLMs, live telemetry, and automated system tools.
           </p>
         </div>
-        <a href="https://github.io" target="_blank" class="btn">Launch AI Portal →</a>
+        <button class="btn" onclick="openAiPortal()">Launch AI Portal →</button>
       </div>
 
       <div class="card">
@@ -109,7 +110,7 @@
             Hard-to-find classic and discontinued games repackaged into clean, single-click Windows installers with zero hassle. Powered by Mr.software.
           </p>
         </div>
-        <a href="#divisions" class="btn btn-gold">Game Vault (Coming Soon)</a>
+        <button class="btn btn-gold" onclick="alert('Legacy Game Installers Portal is launching soon!')">Game Vault (Coming Soon)</button>
       </div>
 
       <div class="card">
@@ -120,7 +121,7 @@
             Original indie games and modern web applications engineered from scratch by our in-house development team.
           </p>
         </div>
-        <a href="#divisions" class="btn">Original Studio (In Development)</a>
+        <button class="btn" onclick="alert('Mr.software Original Games Studio is currently in development!')">Original Studio (In Development)</button>
       </div>
 
     </div>
@@ -149,6 +150,14 @@
   <footer>
     Powered by <strong>Mr.software</strong> • © 2026 Kh. Samiul Basher & Rakibul Hasan Jayead.
   </footer>
+
+  <script>
+    function openAiPortal() {
+      const user = "khsamiulbasher7-arch";
+      const repo = "ratul-dev";
+      window.open("https://" + user + ".github.io/" + repo + "/", "_blank");
+    }
+  </script>
 
 </body>
 </html>
