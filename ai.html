@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr.Software Local Intelligence Portal</title>
+  <link rel="icon" type="image/png" href="ai_logo.png" />
+  <meta property="og:image" content="https://github.io" />
+  <style>
+    :root { --bg: #040914; --card: rgba(13, 25, 48, 0.78); --border: rgba(56, 189, 248, 0.25); --primary: #38bdf8; --accent: #10b981; --danger: #f87171; --gold: #f59e0b; --text: #f1f5f9; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: radial-gradient(circle at top right, #0c2442, var(--bg) 60%); color: var(--text); line-height: 1.6; min-height: 100vh; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 10; background: rgba(4, 9, 20, 0.88); }
+    .logo { display: flex; align-items: center; gap: 12px; font-size: 1.15rem; font-weight: 800; color: var(--primary); letter-spacing: 0.5px; }
+    .logo img { height: 40px; border-radius: 8px; background: #fff; padding: 2px; }
+    .logo small { display: block; font-size: 0.72rem; color: var(--gold); letter-spacing: 0.4px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-weight: 600; transition: 0.2s; font-size: 0.95rem; }
+    nav a:hover { color: var(--primary); }
+    .hero { padding: 80px 8% 55px; max-width: 1150px; margin: auto; }
+    .badge { display: inline-block; padding: 6px 14px; border-radius: 20px; background: rgba(56, 189, 248, 0.12); border: 1px solid var(--primary); color: var(--primary); font-size: 0.85rem; font-weight: 600; margin-bottom: 18px; }
+    .hero h1 { font-size: 2.8rem; line-height: 1.2; margin-bottom: 16px; }
+    .hero h1 span { color: var(--primary); }
+    .hero p { color: var(--muted); font-size: 1.1rem; max-width: 680px; margin-bottom: 28px; }
+    .btn { display: inline-block; padding: 11px 24px; border-radius: 8px; background: var(--primary); color: #030914; font-weight: 700; text-decoration: none; margin-right: 12px; transition: 0.25s; }
+    .btn:hover { background: #7dd3fc; transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    section { padding: 50px 8%; max-width: 1150px; margin: auto; }
+    h2 { font-size: 1.8rem; margin-bottom: 26px; border-left: 4px solid var(--primary); padding-left: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.3s; }
+    .card:hover { border-color: var(--primary); transform: translateY(-4px); }
+    .ver-tag { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 3px 9px; border-radius: 6px; background: rgba(16, 185, 129, 0.15); color: var(--accent); margin-bottom: 10px; }
+    .ver-tag.evil { background: rgba(248, 113, 113, 0.15); color: var(--danger); }
+    .card h3 { color: var(--primary); font-size: 1.3rem; margin-bottom: 8px; }
+    .card.evil-card h3 { color: var(--danger); }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+    .sha { font-family: monospace; font-size: 0.72rem; color: #64748b; word-break: break-all; background: rgba(0,0,0,0.25); padding: 6px 8px; border-radius: 6px; margin-bottom: 14px; }
+    .dl-btn { width: 100%; padding: 11px 14px; border: none; border-radius: 8px; font-size: 0.92rem; font-weight: 700; cursor: pointer; transition: 0.2s; background: var(--primary); color: #030914; }
+    .dl-btn:hover { background: #7dd3fc; }
+    .dl-btn.evil-btn { background: var(--danger); color: #1a0505; }
+    .dl-btn.evil-btn:hover { background: #fca5a5; }
+    .role { display: inline-block; font-size: 0.85rem; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+    footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="ai_logo.png" alt="AI Logo" />
+      <div>Mr.Software Local Intelligence Portal<small>Powered by Mr.Software Corporation</small></div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#downloads">Downloads</a>
+      <a href="games.html">RetroSoft</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="badge">MR.SOFTWARE LOCAL INTELLIGENCE DIVISION</div>
+    <h1>Autonomous <span>Local AI Agents</span> for Windows.</h1>
+    <p>Download official Windows Installers (.exe) of <strong>AETHEN AI</strong> and <strong>EVILTRON AI</strong> — offline-capable desktop assistants powered by local Ollama LLMs.</p>
+    <a href="#downloads" class="btn">Download Releases</a>
+    <a href="#team" class="btn btn-outline">Studio Team</a>
+  </div>
+
+  <section id="downloads">
+    <h2>Official Software Releases</h2>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section id="team">
+    <h2>Studio Team &amp; Leadership</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Kh. Samiul Basher (Ratul)</h3>
+          <div class="role">FOUNDER &amp; LEAD DEVELOPER</div>
+          <p>Creator of AETHEN AI &amp; EVILTRON AI. Leading local AI architecture, desktop automation, and software engineering at Mr.Software Corporation.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>Rakibul Hasan Jayead</h3>
+          <div class="role">ASSISTANT DEVELOPER</div>
+          <p>Collaborating on software testing, QA builds, and helping shape future releases across Mr.Software divisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Powered by <strong>Mr.Software Corporation</strong>. All rights reserved. • © 2026 Kh. Samiul Basher &amp; Rakibul Hasan Jayead.
+  </footer>
+
+  <script>
+    const d = ["https://github.com", "khsamiulbasher7-arch", "ratul-dev", "releases", "download", "v1.0.1"].join("/") + "/";
+    const releases = [
+      { tag: "LATEST RELEASE // v1.0.1", title: "AETHEN AI v1.0.1", desc: "Transparent 8-layer blue matrix UI, live CPU waveform graph, instant SQLite memory recall, popup Memory Vault, and smart background web/winget installer.", sha: "0eab307b3d6214056175202a26848df928ed0bb44fd362f2f6009705b29cfc88", file: "AETHEN_AI_v1.0.1_Installer.exe", evil: false },
+      { tag: "STABLE // v1.0.0", title: "AETHEN AI v1.0.0", desc: "Classic command center edition featuring a glowing neural core, 8-layer matrix rain, system telemetry, and 3-step verified app uninstaller.", sha: "d5a40827802a55702acadf1cdf89305d65555ba651e09a979b3ffc4047aad632", file: "AETHEN_AI_Installer.exe", evil: false },
+      { tag: "DARK EDITION // v1.0.0", title: "EVILTRON AI v1.0.0", desc: "High-contrast dark cyber command agent built for rapid Windows automation, diagnostics, and local Ollama AI execution.", sha: "4b31480ab31c606c0321ff492f415e782c5031426bf1797c10e2cca75010048c", file: "EVILTRON_Installer.exe", evil: true }
+    ];
+    const box = document.getElementById("cards");
+    releases.forEach(r => {
+      const c = document.createElement("div");
+      c.className = r.evil ? "card evil-card" : "card";
+      c.innerHTML = `<div><span class="${r.evil ? "ver-tag evil" : "ver-tag"}">${r.tag}</span><h3>${r.title}</h3><p>${r.desc}</p><div class="sha">SHA-256: ${r.sha}</div></div><a href="${d}${r.file}" download class="${r.evil ? "dl-btn evil-btn" : "dl-btn"}" style="display:block;text-align:center;text-decoration:none;">⬇ Installer (.exe)</a>`;
+      box.appendChild(c);
+    });
+  </script>
+</body>
+</html>
