@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RetroSoft | Powered by Mr.Software Corporation</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root { --bg: #050811; --surface: #0e1628; --border: rgba(245, 158, 11, 0.28); --gold: #f59e0b; --primary: #38bdf8; --accent: #10b981; --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: radial-gradient(circle at top right, #1a162b, var(--bg) 65%); color: var(--text); line-height: 1.6; min-height: 100vh; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 18px 8%; background: rgba(5, 8, 17, 0.92); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; font-weight: 900; color: var(--gold); letter-spacing: 1px; }
+    .brand img { height: 36px; border-radius: 6px; background: #fff; padding: 2px; }
+    .brand span { color: var(--primary); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 22px; font-weight: 600; transition: 0.2s; }
+    nav a:hover { color: var(--gold); }
+    .hero { padding: 80px 8% 55px; max-width: 1150px; margin: auto; text-align: center; }
+    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; background: rgba(245, 158, 11, 0.12); border: 1px solid var(--gold); color: var(--gold); font-size: 0.85rem; font-weight: 700; margin-bottom: 16px; }
+    .hero h1 { font-size: 3rem; margin-bottom: 14px; }
+    .hero p { color: var(--muted); max-width: 700px; margin: 0 auto 28px; font-size: 1.1rem; }
+    .search-bar { max-width: 520px; margin: auto; display: flex; background: var(--surface); border: 1px solid var(--gold); border-radius: 10px; overflow: hidden; }
+    .search-bar input { flex: 1; padding: 12px 16px; border: none; background: transparent; color: #fff; outline: none; font-size: 0.95rem; }
+    section { padding: 45px 8%; max-width: 1150px; margin: auto; }
+    h2 { font-size: 1.75rem; margin-bottom: 24px; border-left: 4px solid var(--gold); padding-left: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.3s; }
+    .card:hover { border-color: var(--gold); transform: translateY(-4px); }
+    .tag { font-size: 0.75rem; font-weight: 700; color: var(--accent); margin-bottom: 8px; display: block; }
+    .card h3 { font-size: 1.3rem; color: var(--gold); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
+    .specs { font-size: 0.82rem; color: #cbd5e1; background: rgba(255,255,255,0.04); padding: 10px; border-radius: 8px; margin-bottom: 16px; }
+    .btn { width: 100%; padding: 11px; border: none; border-radius: 8px; background: var(--gold); color: #1a1000; font-weight: 700; cursor: pointer; font-size: 0.92rem; }
+    .btn:hover { background: #fbbf24; }
+    .btn-blue { background: var(--primary); color: #030712; }
+    footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; margin-top: 50px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <img src="logo.png" alt="Logo" />
+      <div>Retro<span>Soft</span></div>
+    </div>
+    <nav>
+      <a href="index.html">Mr.Software Home</a>
+      <a href="#catalog">Game Catalog</a>
+      <a href="#originals">Original Studio</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="badge">POWERED BY MR.SOFTWARE CORPORATION</div>
+    <h1>Preserving Classic Gaming & Building New Worlds.</h1>
+    <p>Welcome to <strong>RetroSoft</strong> — your hub for classic game documentation, system archives, and original indie games built by Kh. Samiul Basher & Rakibul Hasan Jayead.</p>
+    <div class="search-bar">
+      <input type="text" id="gameSearch" placeholder="Search games, genres, or developers..." onkeyup="filterGames()" />
+    </div>
+  </div>
+
+  <section id="catalog">
+    <h2>Classic & Legacy Game Archive</h2>
+    <div class="grid" id="gameGrid">
+      <div class="card">
+        <div>
+          <span class="tag">ACTION / DRIVING // 2011 ARCHIVE</span>
+          <h3>Driver: San Francisco</h3>
+          <p>Developed by Ubisoft Reflections. Famous for its innovative Shift mechanic and open-world San Francisco street racing.</p>
+          <div class="specs"><strong>Platform:</strong> Windows PC • <strong>Genre:</strong> Open-World Action Driving</div>
+        </div>
+        <button class="btn" onclick="alert('Archive Entry: Driver San Francisco (Ubisoft Reflections).')">View Archive Info</button>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="tag">CLASSIC ARCHIVE // READY FOR ENTRIES</span>
+          <h3>RetroSoft Vault Slot #02</h3>
+          <p>Space reserved for upcoming classic game history entries, community reviews, and patch documentation.</p>
+          <div class="specs"><strong>Curator:</strong> RetroSoft Archive Team</div>
+        </div>
+        <button class="btn" onclick="alert('More classic game profiles coming soon!')">Coming Soon</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="originals">
+    <h2>RetroSoft Original Games</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="tag">IN DEVELOPMENT // BY MR.SOFTWARE TEAM</span>
+          <h3>Project Alpha (Original Game)</h3>
+          <p>Our upcoming original PC game crafted from scratch by Lead Developer Kh. Samiul Basher and Assistant Developer Rakibul Hasan Jayead.</p>
+          <div class="specs"><strong>Engine:</strong> Custom / Indie Pipeline • <strong>Status:</strong> Pre-Production</div>
+        </div>
+        <button class="btn btn-blue" onclick="alert('Stay tuned! Original game release by Mr.Software Corporation is in development.')">Development Updates</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>RetroSoft</strong> — Powered by <strong>Mr.Software Corporation</strong>. All rights reserved. • © 2026 Kh. Samiul Basher & Rakibul Hasan Jayead.
+  </footer>
+
+  <script>
+    function filterGames() {
+      const q = document.getElementById("gameSearch").value.toLowerCase();
+      document.querySelectorAll("#gameGrid .card").forEach(c => {
+        c.style.display = c.innerText.toLowerCase().includes(q) ? "block" : "none";
+      });
+    }
+  </script>
+</body>
+</html>
